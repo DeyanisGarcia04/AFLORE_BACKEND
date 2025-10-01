@@ -1,0 +1,10 @@
+package com.Egresados.backend_p.e.DTO.SimpleDTO;
+
+import lombok.Data;
+
+@Data
+public class CarreraSimpleDTO {
+    private String id;
+    private String siglas;
+    private String nombre;
+}
